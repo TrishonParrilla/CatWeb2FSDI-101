@@ -1,0 +1,16 @@
+body {
+    background-color:sandybrown;
+    font-family: verdana;
+    color:#664121;
+}
+
+nav ul li  {
+    list-style: none;
+    text-align: center;
+    
+    
+}
+
+p {
+    font-size:20px;
+}
